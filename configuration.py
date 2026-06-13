@@ -1,4 +1,4 @@
-URL_SERVICE = "https://cnt-2fc8e9ad-aaf8-4af9-8fbd-ed3759e1d710.containerhub.tripleten-services.com"
+URL_SERVICE = "The link is provided by TripleTen"
 DOC_PATH = "/docs/"
 LOG_MAIN_PATH = "/api/logs/main"
 USERS_TABLE_PATH = "/api/db/resources/user_model.csv"
